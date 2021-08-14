@@ -16,6 +16,8 @@ Leashed mobs and pets may be included or not.
 
 Mob-types that do not exist in your server version will be silently ignored.
 
+🚩 The SlimeDog resource **SheepSpawnColors** has been merged into **MobColors**.
+
 ***
 
 🚧 under construction 🚧 
