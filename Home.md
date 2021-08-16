@@ -19,3 +19,9 @@ Mob-types that do not exist in your server version will be silently ignored.
 🚩 The SlimeDog resource **SheepSpawnColors** has been merged into **MobColors**.
 
 ### Version Support
+
+**MobColors** 1.0.0 is certified for Spigot or Paper, releases 1.13.2, 1.14.4, 1.15.2, 1.16.5, and 1.17.1.
+
+**MobColors** may or may not work on previous Spigot or Paper releases, or other non-Spigot variants.
+
+🚩 Only certified releases are supported.
