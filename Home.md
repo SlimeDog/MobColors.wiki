@@ -24,7 +24,7 @@ WIth the exception of the radius-based commands, all commands may be run at the 
 
 ### Version Support
 
-**MobColors** 1.0.0 is certified for Spigot or Paper, releases 1.13.2, 1.14.4, 1.15.2, 1.16.5, and 1.17.1.
+**MobColors** 1.0.0 is certified for Spigot or Paper, releases 1.16.5 and 1.17.1.
 
 **MobColors** may or may not work on previous Spigot or Paper releases, or other non-Spigot variants.
 
