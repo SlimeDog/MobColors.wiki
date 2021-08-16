@@ -2,6 +2,6 @@
 
 ### How It Works
 
-**MobColors** recolors mobs as chunks are generated in configured worlds. Recoloration is generally triggered by player movement through the world, but can also be forced with commands (see Commands) or with third-party plugins that generate chunks. Performance for player-generated chunks is acceptable, but for the best player experience, larger regions should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or [Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/) or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**.
+**MobColors** recolors mobs as chunks are generated in configured worlds. Recoloration is generally triggered by player movement through the world, but can also be forced with [commands](https://github.com/SlimeDog/MobColors/wiki/Commands)) or by third-party chunk generators. Performance for player-generated chunks is excellent, but for the best player experience, larger regions should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or **[Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/)** or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**.
 
 **MobColors** is provided for your enjoyment and entertainment. We cannot guarantee that the results will meet your needs or desires.
