@@ -8,7 +8,7 @@ commands may be run in-game.
 Players have no permissions by default; all permissions default to <b>OP</b>.
 **mc** may be used as an alias for **mobcolors**.
 <table>
-<tr><td><b>command</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
+<tr><td><b>command&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
 <tr><td>mob colors help</td><td>Display plugin help and command parameters</td>                             <td>mobcolors.use</td></tr>
 <tr><td><!a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color"> mobcolors color &lt;mob-type&gt; radius</a></td>       <td>Color mobs in a specified radius from the player (in-game only)</td><td>mobcolors.color</td></tr>
 <tr><td><!a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color"> mobcolors color &lt;mob-type&gt; region</a></td>      <td>Color mobs in a specified MC region</td><td>mobcolors.color</td></tr>
