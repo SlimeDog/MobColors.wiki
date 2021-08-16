@@ -16,7 +16,11 @@ Leashed mobs and [MyPet](https://www.spigotmc.org/resources/mypet.12725/) pets m
 
 Mob-types that do not exist in your server version will be silently ignored.
 
+WIth the exception of the radius-based commands, all commands may be run at the console. If permissions are explicitly granted, commands may be run in-game. 
+
 🚩 The SlimeDog resource **SheepSpawnColors** has been merged into **MobColors**.
+
+***
 
 ### Version Support
 
