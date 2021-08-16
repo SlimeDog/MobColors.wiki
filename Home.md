@@ -12,7 +12,7 @@
 &nbsp; &nbsp; &mdash; shulker<br>
 &nbsp; &nbsp; &mdash; tropical_fish<br>
 
-Leashed mobs and pets may be included or not.
+Leashed mobs and pets may be included or excluded.
 
 Mob-types that do not exist in your server version will be silently ignored.
 
