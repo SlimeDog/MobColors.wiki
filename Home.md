@@ -12,7 +12,7 @@
 &nbsp; &nbsp; &mdash; shulker :: 16 colors<br>
 &nbsp; &nbsp; &mdash; tropical_fish :: 22 variants<br>
 
-Leashed mobs and pets may be included or excluded.
+Leashed mobs and [MyPet](https://www.spigotmc.org/resources/mypet.12725/) pets may be included or excluded.
 
 Mob-types that do not exist in your server version will be silently ignored.
 
