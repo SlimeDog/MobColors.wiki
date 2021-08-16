@@ -17,3 +17,5 @@ Leashed mobs and [MyPet](https://www.spigotmc.org/resources/mypet.12725/) pets m
 Mob-types that do not exist in your server version will be silently ignored.
 
 🚩 The SlimeDog resource **SheepSpawnColors** has been merged into **MobColors**.
+
+### Version Support
