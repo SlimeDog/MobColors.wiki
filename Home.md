@@ -7,17 +7,13 @@
 &nbsp; &nbsp; &mdash; horse :: 35 variants<br>
 &nbsp; &nbsp; &mdash; llama :: 4 colors<br>
 &nbsp; &nbsp; &mdash; mooshroom :: 2 colors<br>
-&nbsp; &nbsp; &mdash; rabbit :: 6 colors<br>
+&nbsp; &nbsp; &mdash; rabbit :: 8 variants<br>
 &nbsp; &nbsp; &mdash; sheep :: 16 colors<br>
 &nbsp; &nbsp; &mdash; shulker :: 16 colors<br>
-&nbsp; &nbsp; &mdash; tropical_fish<br>
+&nbsp; &nbsp; &mdash; tropical_fish :: 22 variants<br>
 
 Leashed mobs and pets may be included or excluded.
 
 Mob-types that do not exist in your server version will be silently ignored.
 
 🚩 The SlimeDog resource **SheepSpawnColors** has been merged into **MobColors**.
-
-***
-
-🚧 under construction 🚧 
