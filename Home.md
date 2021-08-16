@@ -29,34 +29,3 @@ WIth the exception of the radius-based commands, all commands may be run at the 
 **MobColors** may or may not work on previous Spigot or Paper releases, or on other non-Spigot variants.
 
 🚩 Only certified releases are supported.
-
-***
-
-### SUPPORT
-
-Free support for **MobColors** is offered by SlimeDog and other community members.
-
-### I would like help downloading / installing / configuring / using **MobColors**
-
-We are here to help. Please seek help in the following places (in order of preference).
-
-#### :file_folder: Configuration files
-
-The _config.yml_ and _messages.yml_ files are heavily documented. They may have the answers you seek. For convenience, they are replicated in the wiki (see the sidebar).
-
-#### :book: Wiki
-
-Please make use of the resources available here in the wiki.
-The plugin is extensively documented, and most things are covered and explained here.
-
-Please do not be offended if we respond to a question by pointing back here.
-If the answer is here,
-there is no reason to type it again.
-
-Please take a look through the _**Frequently Asked Questions**_,
-and any sections which are relevant to your question before seeking support with us directly.
-
-#### :speech_balloon: Discussion forum on Spigot
-
-We monitor the [Spigot discussion forum](https://www.spigotmc.org/threads/mobcolors.000000/page-9999) actively,
-and we will respond as soon as humanly possible (please understand that we sleep sometimes).
