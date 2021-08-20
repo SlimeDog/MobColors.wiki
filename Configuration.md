@@ -18,7 +18,7 @@ The configuration options may be changed to reflect your preferences
 <tr><td> <i>mob-type</i>.default.probabilities </td><td> vanilla </td> <td> Probabilities may be changed from the vanilla defaults. Probabilities must sum to 1.0. </td></tr>
 <tr><td> <i>mob-type.scheme-name</i> </td><td> vanilla </td> <td> A defined color/variant scheme. Multiple schemes may be defined. </td></tr>
 <tr><td> <i>mob-type.scheme-name</i>.probabilities </td><td> vanilla </td> <td> Probabilities for a defined scheme. Probabilities must sum to 1.0. </td></tr>
-<tr><td> <i>mob-type.scheme-name</i>.enabled-worlds </td><td> vanilla </td> <td> The defined scheme will be applied only in listed worlds. </td></tr>
+<tr><td> <i>mob-type.scheme-name</i>.enabled-worlds </td><td> none </td> <td> The defined scheme will be applied only in listed worlds. </td></tr>
 </table>
 <!--
 
