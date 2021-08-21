@@ -1,0 +1,43 @@
+![MobColors ▪ Manage mob colors and variants](https://user-images.githubusercontent.com/17748923/129453274-c7136967-992d-4f64-ab89-3a9df01e74ab.png)
+
+### Synopsis
+
+```
+/mobcolors scan distance <d>
+```
+
+### Description
+
+The **color** command scans mobs in the specified distance around the invoker.
+
+### Required parameters
+<table>
+<tr><td> d </td><td> distance from the invoker </td></tr>
+</table>
+
+### Optional parameters
+<table>
+<tr><td> --all </td><td> Include leashed and pet mobs </td></tr>
+<tr><td> --leashed </td><td> Include leashed mobs </td></tr>
+<tr><td> --pets </td><td> Include leashed mobs </td></tr>
+<tr><td> --mob mob-type</td><td> Scan only the specified mob-type </td></tr>
+</table>
+Leashed and pet mobs may be included automatically through configuration options.<br>
+Mob-types are listed in the configuration.
+
+### Output
+
+Completion message
+
+### Examples
+
+In-game
+```
+/mobcolors scan distance <d>
+/mobcolors scan distance <d> --all
+/mobcolors scan distance <d> --mob sheep
+```
+
+### Localization
+
+Messages may be localized. See [Localization](https://github.com/SlimeDog/MobColors/wiki/Localization).
