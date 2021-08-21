@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/mobcolors color <mob-type> region [ [<world>] <x> <z> ]
+/mobcolors color <mob-type> region [ <world> <x> <z> ]
 ```
 
 ### Description
@@ -15,6 +15,9 @@ The **color** command colors the specified mob-type, in the specified world and 
 - world
 - x
 - z
+
+### Required in-game parameters
+- mob-type
 
 ### Optional in-game parameters, if not the current region
 - world
@@ -40,9 +43,6 @@ In-game
 🚧 
 
 /mobcolors color <mob-type> region <world> <x> <z>
-🚧 
-
-/mobcolors color <mob-type> region
 🚧 
 
 ```
