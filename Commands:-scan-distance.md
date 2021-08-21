@@ -3,12 +3,12 @@
 ### Synopsis
 
 ```
-/mobcolors scan distance <d>
+/mobcolors scan distance <d> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
 ```
 
 ### Description
 
-The **scan** command scans mobs in the specified distance around the invoker.
+The **scan** command scans mobs in the specified distance around the invoker. In-game only.
 
 ### Required parameters
 <table>
