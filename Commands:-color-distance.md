@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/mobcolors color distance <r> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
+/mobcolors color distance <d> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
 ```
 
 ### Description
