@@ -3,21 +3,17 @@
 ### Synopsis
 
 ```
-/mobcolors color <mob-type> region [ <world> <x> <z> ]
+/mobcolors color region [ <world> <x> <z> ]
 ```
 
 ### Description
 
-The **color** command colors the specified mob-type, in the specified world and region.
+The **color** command colors mobs in the specified world and MC region.
 
 ### Required console parameters
-- mob-type
 - world
 - x
 - z
-
-### Required in-game parameters
-- mob-type
 
 ### Optional in-game parameters, if not the current region
 - world
@@ -32,17 +28,17 @@ Completion message
 
 At console
 ```
-> mobcolors color <mob-type> region world <x> <z>
+> mobcolors color region world <x> <z>
 🚧 
 
 ```
 
 In-game
 ```
-/mobcolors color <mob-type> region
+/mobcolors color region
 🚧 
 
-/mobcolors color <mob-type> region <world> <x> <z>
+/mobcolors color region <world> <x> <z>
 🚧 
 
 ```
