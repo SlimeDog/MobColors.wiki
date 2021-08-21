@@ -10,7 +10,7 @@
 
 The **color** command colors the specified mob-type, in the specified radius around the invoker.
 
-### In-game parameters
+### Required in-game parameters
 - mob-type
 - x
 - z
