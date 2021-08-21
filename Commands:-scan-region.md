@@ -3,22 +3,30 @@
 ### Synopsis
 
 ```
-/mobcolors scan region [ <world> <x> <z> ]
+/mobcolors scan region [ <world> <x> <z> ] [ --all | --leashed | --pets ] [ --mob <mob-type> ]
+>mobcolors scan region  <world> <x> <z> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
 ```
 
 ### Description
 
-The **color** command scans mobs in the specified world and MC region.
+The **scan** command scans mobs in the specified world and MC region.
 
-### Required console parameters
-- world
-- x
-- z
+### Required console parameters; optional in-game, if scanning outside the current MC region
+<table>
+<tr><td> world </td><td> world </td></tr>
+<tr><td> x </td><td> region-x </td></tr>
+<tr><td> z </td><td> region-z </td></tr>
+</table>
 
-### Optional in-game parameters, if not the current region
-- world
-- x
-- z
+### Optional parameters
+<table>
+<tr><td> --all </td><td> Include leashed and pet mobs </td></tr>
+<tr><td> --leashed </td><td> Include leashed mobs </td></tr>
+<tr><td> --pets </td><td> Include leashed mobs </td></tr>
+<tr><td> --mob mob-type</td><td> Color only the specified mob-type </td></tr>
+</table>
+Leashed and pet mobs may be included automatically through configuration options.<br>
+Mob-types are listed in the configuration.
 
 ### Output
 
@@ -28,19 +36,17 @@ Completion message
 
 At console
 ```
-> mobcolors scan region world <x> <z>
-🚧 
-
+>mobcolors scan region world <x> <z>
+>mobcolors scan region world <x> <z> --all
+>mobcolors scan region world <x> <z> --mob sheep
 ```
 
 In-game
 ```
 /mobcolors scan region
-🚧 
-
 /mobcolors scan region <world> <x> <z>
-🚧 
-
+/mobcolors scan region <world> <x> <z> --all
+/mobcolors scan region <world> <x> <z> --mob sheep
 ```
 
 ### Localization
