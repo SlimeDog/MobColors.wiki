@@ -14,6 +14,11 @@ The **color** command colors mobs in the specified radius around the invoker.
 - x
 - z
 
+### Optional in-game parameters
+- --all
+- --leashed
+- --pets
+
 ### Output
 
 Completion message
