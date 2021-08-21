@@ -36,19 +36,17 @@ Completion message
 
 At console
 ```
-> mobcolors color region world <x> <z>
-🚧 
-
+>mobcolors color region world <x> <z>
+>mobcolors color region world <x> <z> --all
+>mobcolors color region world <x> <z> --mob sheep
 ```
 
 In-game
 ```
 /mobcolors color region
-🚧 
-
 /mobcolors color region <world> <x> <z>
-🚧 
-
+/mobcolors color region <world> <x> <z> --all
+/mobcolors color region <world> <x> <z> --mob sheep
 ```
 
 ### Localization
