@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/mobcolors scan <mob-type> radius <x> <z>
+/mobcolors scan radius <x> <z>
 ```
 
 ### Description
