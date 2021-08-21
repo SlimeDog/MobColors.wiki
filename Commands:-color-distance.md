@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/mobcolors color distance <r>
+/mobcolors color distance <r> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
 ```
 
 ### Description
@@ -20,10 +20,10 @@ The **color** command colors mobs in the specified distance from the invoker. In
 <tr><td> --all </td><td> Include leashed and pet mobs </td></tr>
 <tr><td> --leashed </td><td> Include leashed mobs </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs </td></tr>
-<tr><td> --mob mob-type</td><td> Color only the specified mob-type;
-mob-types are listed in the configuration </td></tr>
+<tr><td> --mob mob-type</td><td> Color only the specified mob-type </td></tr>
 </table>
-Leashed and pet mobs may be included automatically through configuration options.
+Leashed and pet mobs may be included automatically through configuration options.<br>
+Mob-types are listed in the configuration.
 
 ### Output
 
