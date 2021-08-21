@@ -11,13 +11,18 @@
 The **color** command colors mobs in the specified radius around the invoker.
 
 ### Required in-game parameters
-- x
-- z
-
+<table>
+<tr><td> x </td><td> x distance </td></tr>
+<tr><td> z </td><td> z distance </td></tr>
+</table>
 ### Optional in-game parameters
-- --all
-- --leashed
-- --pets
+<table>
+<tr><td> --all </td><td> Include leashed and pet mobs. </td></tr>
+<tr><td> --leashed </td><td> Include leashed mobs. </td></tr>
+<tr><td> --pets </td><td> Include leashed mobs. </td></tr>
+<tr><td> --mob </td><td> Color only the specified mob-type. Mob-types are listed in the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration). </td></tr>
+</table>
+Leashed and pet mobs may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration).
 
 ### Output
 
@@ -28,8 +33,8 @@ Completion message
 In-game
 ```
 /mobcolors color radius <x> <z>
-🚧 
-
+/mobcolors color radius <x> <z> --all
+/mobcolors color radius <x> <z> --mob sheep
 ```
 
 ### Localization
