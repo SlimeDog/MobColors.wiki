@@ -20,9 +20,10 @@ The **color** command colors mobs in the specified radius around the invoker.
 <tr><td> --all </td><td> Include leashed and pet mobs. </td></tr>
 <tr><td> --leashed </td><td> Include leashed mobs. </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs. </td></tr>
-<tr><td> --mob </td><td> Color only the specified mob-type. Mob-types are listed in the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration). </td></tr>
+<tr><td> --mob mob-type</td><td> Color only the specified mob-type.
+Mob-types are listed in the configuration. </td></tr>
 </table>
-Leashed and pet mobs may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration).
+Leashed and pet mobs may be included automatically through configuration options.
 
 ### Output
 
