@@ -6,7 +6,7 @@
 ▪ [Commands & Perms](https://github.com/SlimeDog/MobColors/wiki/Commands)<br> 
 &nbsp;&nbsp; ▫ [color distance](https://github.com/SlimeDog/MobColors/wiki/Commands:-color-distance)<br>
 &nbsp;&nbsp; ▫ [color region](https://github.com/SlimeDog/MobColors/wiki/Commands:-color-region)<br>
-&nbsp;&nbsp; ▫ [scan radius](https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-radius)<br>
+&nbsp;&nbsp; ▫ [scan distance](https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-distance)<br>
 &nbsp;&nbsp; ▫ [scan region](https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-region)<br>
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/MobColors/wiki/Commands:-reload)<br>
 ▪ [Support](https://github.com/SlimeDog/MobColors/wiki/Support) &#128681;<br>
