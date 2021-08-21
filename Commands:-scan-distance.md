@@ -8,7 +8,7 @@
 
 ### Description
 
-The **color** command scans mobs in the specified distance around the invoker.
+The **scan** command scans mobs in the specified distance around the invoker.
 
 ### Required parameters
 <table>
