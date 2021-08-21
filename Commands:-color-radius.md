@@ -3,15 +3,14 @@
 ### Synopsis
 
 ```
-/mobcolors color <mob-type> radius <x> <z>
+/mobcolors color radius <x> <z>
 ```
 
 ### Description
 
-The **color** command colors the specified mob-type, in the specified radius around the invoker.
+The **color** command colors mobs in the specified radius around the invoker.
 
 ### Required in-game parameters
-- mob-type
 - x
 - z
 
@@ -23,7 +22,7 @@ Completion message
 
 In-game
 ```
-/mobcolors color <mob-type> radius <x> <z>
+/mobcolors color radius <x> <z>
 🚧 
 
 ```
