@@ -3,21 +3,17 @@
 ### Synopsis
 
 ```
-/mobcolors scan <mob-type> region [ <world> <x> <z> ]
+/mobcolors scan region [ <world> <x> <z> ]
 ```
 
 ### Description
 
-The **color** command scans the specified mob-type, in the specified world and region.
+The **color** command scans mobs in the specified world and MC region.
 
 ### Required console parameters
-- mob-type
 - world
 - x
 - z
-
-### Required in-game parameters
-- mob-type
 
 ### Optional in-game parameters, if not the current region
 - world
@@ -32,17 +28,17 @@ Completion message
 
 At console
 ```
-> mobcolors scan <mob-type> region world <x> <z>
+> mobcolors scan region world <x> <z>
 🚧 
 
 ```
 
 In-game
 ```
-/mobcolors scan <mob-type> region
+/mobcolors scan region
 🚧 
 
-/mobcolors scan <mob-type> region <world> <x> <z>
+/mobcolors scan region <world> <x> <z>
 🚧 
 
 ```
