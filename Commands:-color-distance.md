@@ -3,19 +3,19 @@
 ### Synopsis
 
 ```
-/mobcolors color radius <x> <z>
+/mobcolors color radius <r>
 ```
 
 ### Description
 
-The **color** command colors mobs in the specified radius around the invoker.
+The **color** command colors mobs in the specified distance from the invoker.
 
-### Required in-game parameters
+### Required parameters
 <table>
-<tr><td> x </td><td> x distance </td></tr>
-<tr><td> z </td><td> z distance </td></tr>
+<tr><td> d </td><td> distance from the invoker </td></tr>
 </table>
-### Optional in-game parameters
+
+### Optional parameters
 <table>
 <tr><td> --all </td><td> Include leashed and pet mobs. </td></tr>
 <tr><td> --leashed </td><td> Include leashed mobs. </td></tr>
@@ -33,9 +33,9 @@ Completion message
 
 In-game
 ```
-/mobcolors color radius <x> <z>
-/mobcolors color radius <x> <z> --all
-/mobcolors color radius <x> <z> --mob sheep
+/mobcolors color distance <d>
+/mobcolors color distance <d> --all
+/mobcolors color distance <d> --mob sheep
 ```
 
 ### Localization
