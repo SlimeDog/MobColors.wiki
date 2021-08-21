@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/phd reload
+/mobcolors reload
 ```
 
 ### Description
