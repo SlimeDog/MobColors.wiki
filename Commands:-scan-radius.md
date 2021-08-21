@@ -8,10 +8,9 @@
 
 ### Description
 
-The **color** command scans the specified mob-type, in the specified radius around the invoker.
+The **color** command scans mobs in the specified radius around the invoker.
 
 ### Required in-game parameters
-- mob-type
 - x
 - z
 
@@ -23,7 +22,7 @@ Completion message
 
 In-game
 ```
-/mobcolors scan <mob-type> radius <x> <z>
+/mobcolors scan radius <x> <z>
 🚧 
 
 ```
