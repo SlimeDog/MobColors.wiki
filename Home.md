@@ -7,7 +7,7 @@
 &nbsp; &nbsp; &mdash; [horse](https://minecraft.fandom.com/wiki/Horse#Appearance) :: 35 variants<br>
 &nbsp; &nbsp; &mdash; [llama](https://minecraft.fandom.com/wiki/Llama) :: 4 colors<br>
 &nbsp; &nbsp; &mdash; [mooshroom](https://minecraft.fandom.com/wiki/Mooshroom#Mooshroom_type) :: 2 colors<br>
-&nbsp; &nbsp; &mdash; [parrot](https://minecraft.fandom.com/wiki/Parrot#Parrot_color) :: 5 variants<br>
+&nbsp; &nbsp; &mdash; [parrot](https://minecraft.fandom.com/wiki/Parrot#Parrot_color) :: 5 colors<br>
 &nbsp; &nbsp; &mdash; [rabbit](https://minecraft.fandom.com/wiki/Rabbit#Variations) :: 8 variants<br>
 &nbsp; &nbsp; &mdash; [sheep](https://minecraft.fandom.com/wiki/Sheep#Sheep_color) :: 16 colors<br>
 &nbsp; &nbsp; &mdash; [shulker](https://minecraft.fandom.com/wiki/Shulker#Shulker_color) :: 16 colors<br>
