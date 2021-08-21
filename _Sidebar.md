@@ -4,8 +4,8 @@
 ▪ [Configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration)<br><!--&nbsp;&nbsp; ▫ [change log 1.0 to 2.0.0](https://github.com/SlimeDog/MobColors/wiki/Configuration-change-log-1.0-to-2.0.0)<br> -->
 ▪ [Localization](https://github.com/SlimeDog/MobColors/wiki/Localization)<br>
 ▪ [Commands & Perms](https://github.com/SlimeDog/MobColors/wiki/Commands)<br> 
-&nbsp;&nbsp; ▫ [color](https://github.com/SlimeDog/MobColors/wiki/Commands:-color)<br>
-&nbsp;&nbsp; ▫ [scan](https://github.com/SlimeDog/MobColors/wiki/Commands:-scan)<br>
+&nbsp;&nbsp; ▫ [color radius](https://github.com/SlimeDog/MobColors/wiki/Commands:-color-radius)<br>
+&nbsp;&nbsp; ▫ [scan radius](https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-radius)<br>
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/MobColors/wiki/Commands:-reload)<br>
 ▪ [Support](https://github.com/SlimeDog/MobColors/wiki/Support) &#128681;<br>
 ▪ [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ)<br>
