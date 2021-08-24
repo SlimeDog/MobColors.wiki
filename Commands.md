@@ -10,9 +10,9 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <table>
 <tr><td><b>command&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
 <tr><td>mobcolors help</td><td>Display plugin help and command parameters</td>                             <td>mobcolors.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color-radius"> mobcolors color radius</a></td>       <td>Color mobs in a specified radius from the player (in-game only)</td><td>mobcolors.color</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color-distance"> mobcolors color distance</a></td>       <td>Color mobs in a specified radius from the player (in-game only)</td><td>mobcolors.color</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color-region"> mobcolors color region</a></td>      <td>Color mobs in a specified MC region</td><td>mobcolors.color</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-radius"> mobcolors scan radius</a></td>  <td>Scan mobs in a specified radius from the player (in-game only)</td><td>mobcolors.scan</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-distance"> mobcolors scan distance</a></td>  <td>Scan mobs in a specified radius from the player (in-game only)</td><td>mobcolors.scan</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-region"> mobcolors scan region</a></td> <td>Scan mobs in a specified MC region</td><td>mobcolors.scan</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-reload"> mobcolors reload</a></td>    <td>Reload configuration and messages</td><td>mobcolors.reload</td></tr>
 </table>
