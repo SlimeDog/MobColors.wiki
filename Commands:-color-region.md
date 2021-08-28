@@ -3,8 +3,8 @@
 ### Synopsis
 
 ```
-/mobcolors color region [ <world> <x> <z> ] [ --all | --leashed | --pets ] [ --mob <mob-type> ]
->mobcolors color region <world> <x> <z> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
+/mobcolors color region [ <world> <x> <z> ] [ --all | --leashed | --pets ] [ --mob <mob-type> ] [ --scan ]
+>mobcolors color region <world> <x> <z> [ --all | --leashed | --pets ] [ --mob <mob-type> ] [ --scan ]
 ```
 
 ### Description
@@ -24,6 +24,7 @@ The **color** command colors mobs in the specified world and MC region.
 <tr><td> --leashed </td><td> Include leashed mobs </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs </td></tr>
 <tr><td> --mob mob-type</td><td> Color only the specified mob-type </td></tr>
+<tr><td> --scan </td><td> Scan (ie., count) the selected area after coloring the mobs </td></tr>
 </table>
 
 Leashed and pet mobs may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options.<br>
