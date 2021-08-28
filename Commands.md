@@ -10,7 +10,7 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <table>
 <tr><td><b>command&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
 <tr><td>mobcolors help</td><td>Display plugin help and command parameters</td>                             <td>mobcolors.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-info"> mobcolors info</a></td><td>Display information about enabled mob-types and worlds</td>                             <td>mobcolors.info</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-info"> mobcolors info</a></td><td>List color-maps for enabled mob-types in each world</td>                             <td>mobcolors.info</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color-distance"> mobcolors color distance</a></td>       <td>Color mobs within a specified distance from the player (in-game only)</td><td>mobcolors.color</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-color-region"> mobcolors color region</a></td>      <td>Color mobs in a specified MC region</td><td>mobcolors.color</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/MobColors/wiki/Commands:-scan-distance"> mobcolors scan distance</a></td>  <td>Scan mobs within a specified distance from the player (in-game only)</td><td>mobcolors.scan</td></tr>
