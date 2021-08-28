@@ -8,7 +8,7 @@
 
 ### Description
 
-The **color** command colors mobs in the specified distance around the invoker. In-game only.
+The **color** command colors mobs within the specified distance around the invoker. In-game only.
 
 ### Required parameters
 <table>
