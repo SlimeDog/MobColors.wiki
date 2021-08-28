@@ -3,3 +3,6 @@
 ### Technical Details
 
 🚧 Under Construction 🚧
+
+⚠️ Our **SheepSpawnColors** resource has been merged into **MobColors**.
+Remember to uninstall **SheepSpawnColors** when you install **MobColors**.
