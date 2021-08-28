@@ -5,4 +5,4 @@
 🚧 Under Construction 🚧
 
 ⚠️ Our **SheepSpawnColors** resource has been merged into **MobColors**.
-Remember to uninstall **SheepSpawnColors** when you install **MobColors**.
+See the [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ) for migration instructions.
