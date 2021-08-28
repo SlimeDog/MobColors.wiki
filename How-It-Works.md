@@ -8,3 +8,6 @@
 
 ### ⚠️ Caveats and warnings
 * <u>Unmapped chunks.</u> Mobs in chunks generated before **MobColors** is enabled (or installed) will need to be colored manually with [commands](https://github.com/SlimeDog/MobColors/wiki/Commands). See [World Repair](https://github.com/SlimeDog/MobColors/wiki/World-Repair) for more details.
+
+🚩 Our **SheepSpawnColors** resource has been merged into **MobColors**.
+Remember to uninstall **SheepSpawnColors** when you install **MobColors**.
