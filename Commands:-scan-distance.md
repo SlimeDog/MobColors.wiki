@@ -8,7 +8,7 @@
 
 ### Description
 
-The **scan** command scans mobs in the specified distance around the invoker. In-game only.
+The **scan** command scans mobs within the specified distance around the invoker. In-game only.
 
 ### Required parameters
 <table>
