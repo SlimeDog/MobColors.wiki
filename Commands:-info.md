@@ -8,11 +8,11 @@
 
 ### Description
 
-The **info** command list color-maps for enabled mob-types, optionally in a single world.
+The **info** command lists color schemes for enabled mob-types in each world, optionally in a single world.
 
 ### Optional parameters
 <table>
-<tr><td> world </td><td> Give color-map information only for the specified world </td></tr>
+<tr><td> world </td><td> List color schemes only for the specified world </td></tr>
 </table>
 
 ### Output
