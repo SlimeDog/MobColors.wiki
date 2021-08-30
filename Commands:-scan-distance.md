@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/mobcolors scan distance <d> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
+/mobcolors scan distance <d> [ --all | --leashed | --pets | --traders ] [ --mob <mob-type> ]
 ```
 
 ### Description
@@ -20,6 +20,7 @@ The **scan** command scans mobs within the specified distance around the invoker
 <tr><td> --all </td><td> Include leashed and pet mobs </td></tr>
 <tr><td> --leashed </td><td> Include leashed mobs </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs </td></tr>
+<tr><td> --traders </td><td> Include trader llamas (valid only for mob-type llama) </td></tr>
 <tr><td> --mob mob-type</td><td> Scan only the specified mob-type </td></tr>
 </table>
 
