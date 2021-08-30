@@ -40,7 +40,7 @@
 
 Coloration is generally triggered by player movement through the world, but can also be forced with [commands](https://github.com/SlimeDog/MobColors/wiki/Commands) or by third-party chunk generators. With the exception of the radius-based commands, commands may be run at the console. If permissions are explicitly granted, commands may be run in-game. 
 
-Leashed mobs and [MyPet](https://www.spigotmc.org/resources/mypet.12725/) pets may be included or excluded.
+Leashed mobs and [MyPet](https://www.spigotmc.org/resources/mypet.12725/) pets and trader llamas may be included or excluded.
 
 Mob-types that do not exist in your server version will be silently ignored.
 
