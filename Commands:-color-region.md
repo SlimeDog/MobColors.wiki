@@ -4,7 +4,7 @@
 
 ```
 /mobcolors color region [ <world> <x> <z> ] [ --all | --leashed | --pets | --traders ] [ --mob <mob-type> ] [ --scan ]
->mobcolors color region <world> <x> <z> [ --all | --leashed | --pets ] [ --mob <mob-type> ] [ --scan ]
+>mobcolors color region <world> <x> <z> [ --all | --leashed | --pets | --traders ] [ --mob <mob-type> ] [ --scan ]
 ```
 
 ### Description
