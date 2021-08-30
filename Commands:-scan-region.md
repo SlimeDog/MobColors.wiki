@@ -3,8 +3,8 @@
 ### Synopsis
 
 ```
-/mobcolors scan region [ <world> <x> <z> ] [ --all | --leashed | --pets ] [ --mob <mob-type> ]
->mobcolors scan region  <world> <x> <z> [ --all | --leashed | --pets ] [ --mob <mob-type> ]
+/mobcolors scan region [ <world> <x> <z> ] [ --all | --leashed | --pets --traders ] [ --mob <mob-type> ]
+>mobcolors scan region  <world> <x> <z> [ --all | --leashed | --pets -- traders ] [ --mob <mob-type> ]
 ```
 
 ### Description
@@ -23,6 +23,7 @@ The **scan** command scans mobs in the specified world and MC region.
 <tr><td> --all </td><td> Include leashed and pet mobs </td></tr>
 <tr><td> --leashed </td><td> Include leashed mobs </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs </td></tr>
+<tr><td> --traders </td><td> Include trader llamas (valid only for mob-type llama) </td></tr>
 <tr><td> --mob mob-type</td><td> Color only the specified mob-type </td></tr>
 </table>
 
