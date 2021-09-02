@@ -3,6 +3,7 @@
 ### Technical Details
 
 Distance commands are limited to 512 meters (blocks).
+Distance is measured as a square cuboid, d meters from the invoker in the X and Z dimensions, projected to the full world height.
 
 ### Dependencies
 
