@@ -14,6 +14,7 @@ The **color** command colors mobs within the specified distance around the invok
 <table>
 <tr><td> d </td><td> distance from the invoker </td></tr>
 </table>
+Distance is measured as a square cuboid, d meters from the invoker in the X and Z dimensions, projected to the full world height.
 
 ### Optional parameters
 <table>
@@ -25,7 +26,7 @@ The **color** command colors mobs within the specified distance around the invok
 <tr><td> --scan </td><td> Scan (ie., count) the selected area after coloring the mobs </td></tr>
 </table>
 
-Leashed and pet mobs may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options.<br>
+Leashed and pet mobs and trader llamas may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options.<br>
 Mob-types are listed in the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration).
 
 ### Output
