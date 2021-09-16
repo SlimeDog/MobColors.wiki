@@ -22,7 +22,7 @@ Distance is measured as a square cuboid, d meters from the invoker in the X and 
 <tr><td> --leashed </td><td> Include leashed mobs </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs </td></tr>
 <tr><td> --traders </td><td> Include trader llamas (valid only for mob-type llama) </td></tr>
-<tr><td> --mob mob-type</td><td> Color only the specified mob-type </td></tr>
+<tr><td> --mob &lt;mob-type&gt;</td><td> Color only the specified mob-type </td></tr>
 <tr><td> --scan </td><td> Scan (ie., count) the selected area after coloring the mobs </td></tr>
 </table>
 
