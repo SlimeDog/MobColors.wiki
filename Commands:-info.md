@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/mobcolors info [ world ]
+/mobcolors info [ world ] [ --mob <mob-type> ]
 ```
 
 ### Description
@@ -13,6 +13,7 @@ The **info** command lists color-schemes for enabled mob-types in each world, op
 ### Optional parameters
 <table>
 <tr><td> world </td><td> List color-schemes only for the specified world </td></tr>
+<tr><td> --mob &lt;mob-type&gt; </td><td> List color-schemes only for the specified mob-type </td></tr>
 </table>
 
 ### Output
@@ -24,6 +25,7 @@ List of enabled mob-types and color-schemes, per world.
 ```
 /mobcolors info
 /mobcolors info world
+/mobcolors info world --mob axolotl
 ```
 
 ### Localization
