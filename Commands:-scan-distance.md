@@ -22,7 +22,7 @@ Distance is measured as a square cuboid, d meters from the invoker in the X and 
 <tr><td> --leashed </td><td> Include leashed mobs </td></tr>
 <tr><td> --pets </td><td> Include leashed mobs </td></tr>
 <tr><td> --traders </td><td> Include trader llamas (valid only for mob-type llama) </td></tr>
-<tr><td> --mob mob-type</td><td> Scan only the specified mob-type </td></tr>
+<tr><td> --mob &lt;mob-type&gt;</td><td> Scan only the specified mob-type </td></tr>
 </table>
 
 Leashed and pet mobs and trader llamas may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options.<br>
