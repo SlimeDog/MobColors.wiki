@@ -2,7 +2,7 @@
 
 ### How It Works
 
-**MobColors** recolors mobs, using [configured color-schemes](https://github.com/SlimeDog/MobColors/wiki/Configuration), as chunks are generated. Coloration is generally triggered by player movement through the world, but can also be forced with [commands](https://github.com/SlimeDog/MobColors/wiki/Commands) or by third-party chunk generators. **MobColors** itself does not generate any chunks; it operates only as new chunks are loaded by player movement, or by commands on previously-generated chunks.
+**MobColors** recolors mobs, using [configured color-schemes](https://github.com/SlimeDog/MobColors/wiki/Configuration), as chunks are generated. Coloration is usually triggered by player movement through the world, but can also be forced with [commands](https://github.com/SlimeDog/MobColors/wiki/Commands) or by third-party chunk generators. **MobColors** itself does not generate any chunks; it operates only as new chunks are loaded by player movement, or by commands on previously-generated chunks.
 
 Performance for player-generated chunks is excellent, but for the best player experience, larger regions should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or **[Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/)** or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**. Configuration is world-specific.
 
