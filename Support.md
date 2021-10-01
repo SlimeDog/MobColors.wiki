@@ -9,7 +9,7 @@ open an [issue](https://github.com/SlimeDog/MobColors/issues) and follow the tem
 We will address it quickly, and GitHub provides clear, threaded issue tracking.
 
 &#128681; Only [certified releases](https://github.com/SlimeDog/MobColors/wiki#version-support) are supported.
-Please update to a certified ** MobColors** and server release before proceeding.
+Please update to a certified **MobColors** and server release before proceeding.
 
 ### Help understanding features, installation, and configuration
 
