@@ -42,7 +42,7 @@ Coloration is generally triggered by player movement through the world, but can 
 
 Leashed mobs and [MyPet](https://www.spigotmc.org/resources/mypet.12725/) pets and trader llamas may be included or excluded.
 
-Mob-types that do not exist in your server version will be silently ignored.
+Mob-types that do not exist in your server version will be ignored.
 
 ⚠️ Our **SheepSpawnColors** resource has been merged into **MobColors**.
 See the [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ) for migration instructions.
