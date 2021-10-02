@@ -6,6 +6,8 @@
 
 Performance for player-generated chunks is excellent, but for the best player experience, larger regions should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or **[Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/)** or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**. Configuration is world-specific.
 
+Mob-types that do not exist in your server version -- for example, axolotl in MC 1.14.4 -- will throw a console/log warning if enabled, but are otherwise ignored.
+
 **MobColors** is provided for your enjoyment and entertainment. We cannot guarantee that the results will meet your needs or desires.
 
 ### Caveats and warnings
