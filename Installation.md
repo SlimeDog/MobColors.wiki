@@ -1,9 +1,9 @@
 ![MobColors ▪ Manage mob colors and variants](https://user-images.githubusercontent.com/17748923/129453274-c7136967-992d-4f64-ab89-3a9df01e74ab.png)
 
-Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
-
 ⚠️ Our **SheepSpawnColors** resource has been merged into **MobColors**.
 See the [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ) for migration instructions.
+
+Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
 
 * Verify that your server is running a compatible version of Spigot or Paper. See [Version Support](https://github.com/SlimeDog/MobColors/wiki#version-support).
 * Review the release documentation to identify configuration or message changes.
