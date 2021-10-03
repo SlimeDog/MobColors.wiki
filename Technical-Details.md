@@ -13,20 +13,17 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
-<tr><td> 2021-10-xx </td><td> 17      </td><td> 1.17.1-3246   </td><td> 1.17.1-284 </td></tr>
-<tr><td> 2021-10-xx </td><td> 16.0.2  </td><td> 1.17.1-3246   </td><td> 1.17.1-284 </td></tr>
-<tr><td> 2021-10-xx </td><td> 16.0.2  </td><td> 1.16.5-3096   </td><td> 1.16.5-776 </td></tr>
-<tr><td> 2021-10-xx </td><td> 11.0.12 </td><td> 1.15.2-2703   </td><td>            </td></tr>
-<tr><td> 2021-10-xx </td><td> 11.0.12 </td><td> 1.14.4-2502-b </td><td>            </td></tr>
-<!--
-<tr><td> 2021-10-xx </td><td> 11.0.12 </td><td> 1.13.2-2148-c </td><td>            </td></tr>
--->
+<tr><td> 2021-10-04 </td><td> 17      </td><td> 1.17.1-3246   </td><td> 1.17.1-300 </td></tr>
+<tr><td> 2021-10-04 </td><td> 16.0.2  </td><td> 1.17.1-3246   </td><td> 1.17.1-284 </td></tr>
+<tr><td> 2021-10-04 </td><td> 16.0.2  </td><td> 1.16.5-3096   </td><td> 1.16.5-776 </td></tr>
+<tr><td> 2021-10-04 </td><td> 11.0.12 </td><td> 1.15.2-2703   </td><td>            </td></tr>
+<tr><td> 2021-10-04 </td><td> 11.0.12 </td><td> 1.14.4-2502-b </td><td>            </td></tr>
 </table>
 
 &#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/MobColors/wiki#version-support) for each platform is supported.
 Please update to the latest certified **MobColors** release and platform release, before proceeding.
 
-### Files in plugins/NetworkInterceptor/
+### Files in plugins/MobColors/
 
 <table>
 <tr><td><b>Filename</b>   </td><td> <b>Content</b> </td></tr>
