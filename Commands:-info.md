@@ -26,6 +26,7 @@ List of enabled mob-types and color-schemes, per world.
 /mobcolors info
 /mobcolors info world
 /mobcolors info world --mob axolotl
+/mobcolors info --mob axolotl
 ```
 
 ### Localization
