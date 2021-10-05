@@ -28,7 +28,8 @@ The **color** command colors mobs in the specified world and MC region.
 <tr><td> --scan </td><td> Scan (ie., count) the selected area after coloring the mobs </td></tr>
 </table>
 
-Leashed and pet mobs may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options.<br>
+🚩 The `--all`, `--leashed`, `--pet`, or `--traders` command flag parameters must be used explicitly to include those types in commands, regardless of [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) settings. (Leashed and pet mobs and trader llamas will be included automatically in natural mob generation if the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options are set to `true`.)
+
 Mob-types are listed in the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration).
 
 ### Output
