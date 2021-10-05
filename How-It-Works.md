@@ -17,5 +17,6 @@ Mob-types that do not exist in your server version -- for example, axolotl in MC
 
 ⚠️ <u>Coloring regions and over large distances is a cpu-intensive activity.</u> During that process, TPS may drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or [Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/) or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**, after **MobColors** has been properly configured. Your test server is your friend.
 
-⚠️ **SheepSpawnColors** resource has been merged into **MobColors**.
+### Migration from SheepSpawnColors
+**SheepSpawnColors** resource has been merged into **MobColors**.
 See the [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ) for migration instructions.
