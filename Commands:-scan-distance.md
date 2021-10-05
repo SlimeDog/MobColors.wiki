@@ -25,7 +25,8 @@ Distance is measured as a square cuboid, d meters from the invoker in the X and 
 <tr><td> --mob &lt;mob-type&gt;</td><td> Scan only the specified mob-type </td></tr>
 </table>
 
-Leashed and pet mobs and trader llamas may be included automatically through [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options.<br>
+🚩 The `--all`, `--leashed`, `--pet`, or `--traders` command flag parameters must be used explicitly to include those types in commands, regardless of [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) settings. (Leashed and pet mobs and trader llamas will be included automatically in natural mob generation if the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration) options are set to `true`.)
+
 Mob-types are listed in the [configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration).
 
 ### Output
