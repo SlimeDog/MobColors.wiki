@@ -15,7 +15,7 @@ Mob-types that do not exist in your server version -- for example, axolotl in MC
 
 ⚠️ <u>Color remapping cannot be reversed.</u> Always backup the server before using this plugin, and test the functionality before you use it on a production server.
 
-⚠️ <u>Coloring regions and over large distances is a cpu-intensive activity.</u> During that process, TPS may drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or [Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/) or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**, after **MobColors** has been properly configured. Your test server is your friend.
+⚠️ <u>Coloring regions and over large distances is a cpu-intensive activity.</u> During that process, TPS may drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or **[Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/)** or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**, after **MobColors** has been properly configured. Your test server is your friend.
 
 ### Migration from SheepSpawnColors
 **SheepSpawnColors** resource has been merged into **MobColors**.
