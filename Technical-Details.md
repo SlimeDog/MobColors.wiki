@@ -13,6 +13,7 @@ None
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td> 2021-10-30 </td><td> 17.0.1  </td><td> 1.18-3332     </td><td> <i>pending</i> </td></tr>
 <tr><td> 2021-10-11 </td><td> 17      </td><td> 1.17.1-3246   </td><td> 1.17.1-300 </td></tr>
 <tr><td> 2021-10-11 </td><td> 16.0.2  </td><td> 1.17.1-3246   </td><td> 1.17.1-284 </td></tr>
 <tr><td> 2021-10-11 </td><td> 16.0.2  </td><td> 1.16.5-3096   </td><td> 1.16.5-776 </td></tr>
