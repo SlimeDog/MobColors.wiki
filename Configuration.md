@@ -4,7 +4,7 @@
 
 The [current default configuration file](https://github.com/SlimeDog/MobColors/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/MobColors/blob/master/src/main/resources/config.yml).
 
-The configuration options may be changed to reflect your preferences
+The configuration options may be changed to reflect your preferences.
 
 <table>
 <tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default</b></td><td><b>description</b></td></tr>
