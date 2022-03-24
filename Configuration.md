@@ -1,7 +1,5 @@
 ![MobColors ▪ Manage mob colors and variants](https://user-images.githubusercontent.com/17748923/129453274-c7136967-992d-4f64-ab89-3a9df01e74ab.png)
 
-### Configuration
-
 The [current default configuration file](https://github.com/SlimeDog/MobColors/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/MobColors/blob/master/src/main/resources/config.yml).
 The configuration options may be changed to reflect your preferences.
 
