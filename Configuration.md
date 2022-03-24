@@ -3,9 +3,21 @@
 ### Configuration
 
 The [current default configuration file](https://github.com/SlimeDog/MobColors/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/MobColors/blob/master/src/main/resources/config.yml).
-
 The configuration options may be changed to reflect your preferences.
 
+**Recommendation**: Save a backup of the file before you change it.
+
+### How to
+
+* Edit <u>_plugins/MobColors/config.yml_</u> to suit your preferences.
+* Reload **MobColors** or restart the server.
+
+The configuration file must contain [valid YAML](http://www.yamllint.com).
+
+&#128681; YAML errors in the configuration may cause **AggressiveAnimals** to be disabled, depending on their severity.
+Check the log, correct the errors and restart the server.
+
+### Configuration parameters
 <table>
 <tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default</b></td><td><b>description</b></td></tr>
 <tr><td> check-for-updates </td><td> true </td><td> If you do not want available updates announced in the console log, you may disable it. </td></tr>
