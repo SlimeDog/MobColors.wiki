@@ -14,7 +14,7 @@ The configuration options may be changed to reflect your preferences.
 
 The configuration file must contain [valid YAML](http://www.yamllint.com).
 
-&#128681; YAML errors in the configuration may cause **AggressiveAnimals** to be disabled, depending on their severity.
+&#128681; YAML errors in the configuration may cause **MobColors** to be disabled, depending on their severity.
 Check the log, correct the errors and restart the server.
 
 ### Configuration parameters
