@@ -9,6 +9,13 @@ Distance is measured as a square cuboid, d meters from the invoker in the X and 
 
 None
 
+### Certification platforms for MobColors 1.1.0
+
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td> 2022-07-10 </td><td> 17.0.3  </td><td> 1.19-3550     </td><td> 1.19-58    </td></tr>
+</table>
+
 ### Certification platforms for MobColors 1.0.0
 
 <table>
