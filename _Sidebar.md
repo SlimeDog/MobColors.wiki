@@ -15,6 +15,7 @@
 ▪ [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ)<br>
 ▪ [Technical Details](https://github.com/SlimeDog/MobColors/wiki/Technical-Details)<br>
 ▪ [Futures](https://github.com/SlimeDog/MobColors/wiki/Futures)<br>
-<!-- ▪ [$Donate](https://paypal.me/RAMcIntosh) -->
+
+<a href="https://www.spigotmc.org/resources/96771/">![download-on-spigot](https://user-images.githubusercontent.com/17748923/187102011-b72e0f1d-ba74-4cb2-a69e-46f48cb364b5.png)</a>
 
 <a target="_blank" href="https://paypal.me/RAMcIntosh">![$Donate](https://user-images.githubusercontent.com/17748923/77035741-b7d71f00-696a-11ea-99ec-5cdc07a9bfc4.gif)</a>
