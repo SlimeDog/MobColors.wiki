@@ -3,6 +3,7 @@
 ▪ [Installation](https://github.com/SlimeDog/MobColors/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration)<br><!--&nbsp;&nbsp; ▫ [change log 1.0 to 2.0.0](https://github.com/SlimeDog/MobColors/wiki/Configuration-change-log-1.0-to-2.0.0)<br> -->
 ▪ [Localization](https://github.com/SlimeDog/MobColors/wiki/Localization)<br>
+&nbsp;&nbsp; ▫ [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes)<br>
 ▪ [Commands & Perms](https://github.com/SlimeDog/MobColors/wiki/Commands)<br> 
 &nbsp;&nbsp; ▫ [info](https://github.com/SlimeDog/MobColors/wiki/Commands:-info)<br>
 &nbsp;&nbsp; ▫ [color distance](https://github.com/SlimeDog/MobColors/wiki/Commands:-color-distance)<br>
