@@ -2,4 +2,4 @@
 
 ### Futures
 
-Mobs introduced in future versions of Minecraft will be incorporated into *MobColors* immediately following the associated releases of Spigot and Paper. No new mobs are expected in Minecraft 1.18.
+Mobs introduced in future versions of Minecraft will be incorporated into *MobColors* immediately following the associated releases of Spigot and Paper.
