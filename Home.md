@@ -59,7 +59,9 @@ See the [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ) for migration inst
 
 **MobColors 1.1.1** was certified for **Paper 1.19.4** and **Spigot 1.19.4**.
 
+<!--
 **MobColors 1.1.0** was certified for **Paper 1.19.3** and **Spigot 1.19.3** and.
+-->
 
 **MobColors 1.0.0** was certified for **Spigot 1.14.4, 1.15.2, 1.16.5, 1.17.1** and **1.18.x**; and **Paper 1.16.5, 1.17.1** and **1.18.2**.
 
