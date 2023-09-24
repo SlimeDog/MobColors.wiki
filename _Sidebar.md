@@ -1,4 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/MobColors/wiki/)<br>
+▪ [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support)<br>
 ▪ [How It Works](https://github.com/SlimeDog/MobColors/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/MobColors/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/MobColors/wiki/Configuration)<br><!--&nbsp;&nbsp; ▫ [change log 1.0 to 2.0.0](https://github.com/SlimeDog/MobColors/wiki/Configuration-change-log-1.0-to-2.0.0)<br> -->
