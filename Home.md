@@ -1,5 +1,11 @@
 ![MobColors ▪ Manage mob colors and variants](https://user-images.githubusercontent.com/17748923/129453274-c7136967-992d-4f64-ab89-3a9df01e74ab.png)
 
+### Version Support
+
+See [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support)
+
+***
+
 **MobColors** manages mob colors and variants, on a server-wide or per-world basis. Any or all of the following mob-types may be managed:<br>
 <table>
 <tr><td><a href="https://minecraft.fandom.com/wiki/Axolotl">axolotl</a></td>
@@ -50,11 +56,3 @@ Mob-types that do not exist in your server version -- for example, axolotl in MC
 
 ⚠️ Our **SheepSpawnColors** resource has been merged into **MobColors**.
 See the [FAQ](https://github.com/SlimeDog/MobColors/wiki/FAQ) for migration instructions.
-
-***
-
-### Version Support
-
-See [Technical Details](https://github.com/SlimeDog/MobColors/wiki/Technical-Details)
-
-🚩 Only certified releases are supported.
