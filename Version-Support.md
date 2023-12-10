@@ -4,6 +4,7 @@
 
 <table>
 <tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td> 1.1.5 </td><td> 2023-12-09 </td><td> 21.0.1  </td><td> 1.20.4-3966   </td><td> 1.20.4-319 </td></tr>
 <tr><td> 1.1.4 </td><td> 2023-09-24 </td><td> 21      </td><td> 1.20.2-3886   </td><td> 1.20.2-197 </td></tr>
 <tr><td> 1.1.4 </td><td> 2023-06-15 </td><td> 20.0.1  </td><td> 1.20.1-3804   </td><td> 1.20.1-20  </td></tr>
 <tr><td> 1.1.1 </td><td> 2023-03-17 </td><td> 19      </td><td> 1.19.4-3684   </td><td> 1.19.4-457 </td></tr>
