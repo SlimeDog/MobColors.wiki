@@ -95,7 +95,20 @@ See [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support
 <tr><td><a href="https://minecraft.wiki/w/Tropical_Fish">tropical_fish</a></td>
 <td> <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/TropicalFish.Pattern.html">12 patterns</a><br><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html">16 body colors</a><br><a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html">16 pattern colors</a> </td><td>
 <img src="https://minecraft.wiki/images/thumb/Wild_Tropical_Fish_Variants.png/300px-Wild_Tropical_Fish_Variants.png?3ca53">
-</td></tr></table>
+</td></tr>
+<tr><td><a href="https://minecraft.wiki/w/Wolf">wolf</a></td>
+<td> <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Wolf.Type.html">9 variants</a> </td><td>
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Ashen_Wolf_JE1.png/120px-Ashen_Wolf_JE1.png?83aab">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Black_Wolf_JE1.png/120px-Black_Wolf_JE1.png?4056b">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Chestnut_Wolf_JE1.png/120px-Chestnut_Wolf_JE1.png?0a34d">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Wolf_JE2_BE2.png/120px-Wolf_JE2_BE2.png?ee46e">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Rusty_Wolf_JE1.png/120px-Rusty_Wolf_JE1.png?ab57a">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Snowy_Wolf_JE1.png/120px-Snowy_Wolf_JE1.png?ccaaf">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Spotted_Wolf_JE1.png/120px-Spotted_Wolf_JE1.png?5e85b">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Striped_Wolf_JE1.png/120px-Striped_Wolf_JE1.png?33c07">
+<img height="37" width="40" src="https://minecraft.wiki/images/thumb/Woods_Wolf_JE1.png/120px-Woods_Wolf_JE1.png?5fee0">
+<i>pending MC 1.20.5</i></td></tr>
+</table>
 
 **`YOU MUST ENABLE THE MOB-TYPES YOU WISH TO MANAGE. No mob-types are enabled by default.`​**
 
