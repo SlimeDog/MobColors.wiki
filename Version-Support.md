@@ -3,7 +3,7 @@
 ### Certification platforms for MobColors
 
 <table>
-<tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java<sup>1</sup></b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
 <tr><td> 1.1.5 </td><td> 2023-12-09 </td><td> 21.0.1  </td><td> 1.20.4-3966   </td><td> 1.20.4-319 </td></tr>
 <tr><td> 1.1.4 </td><td> 2023-09-24 </td><td> 21      </td><td> 1.20.2-3886   </td><td> 1.20.2-197 </td></tr>
 <tr><td> 1.1.4 </td><td> 2023-06-15 </td><td> 20.0.1  </td><td> 1.20.1-3804   </td><td> 1.20.1-20  </td></tr>
@@ -22,5 +22,7 @@
 <tr><td> 1.0.0 </td><td> 2021-10-11 </td><td> 11.0.12 </td><td> 1.14.4-2502-b </td><td>            </td></tr>
 </table>
 
-&#128681; Only the latest certified release for each platform is supported.
-Please update to the latest certified **MobColors** release and platform release, before proceeding.
+🚩 Only the latest certified release for each platform is supported. Please update to the latest certified **MobColors** release and platform release, before proceeding.
+
+<hr width=25%>
+<sup>1</sup> Compatibility with previous Java versions is assumed, but not verified.
