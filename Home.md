@@ -97,7 +97,7 @@ See [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support
 <img src="https://minecraft.wiki/images/thumb/Wild_Tropical_Fish_Variants.png/300px-Wild_Tropical_Fish_Variants.png?3ca53">
 </td></tr>
 <tr><td><a href="https://minecraft.wiki/w/Wolf">wolf</a></td>
-<td> <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Wolf.Type.html">9 variants</a> </td><td>
+<td> <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Wolf.Variant.html">9 variants</a> </td><td>
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Ashen_Wolf_JE1.png/120px-Ashen_Wolf_JE1.png?83aab">
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Black_Wolf_JE1.png/120px-Black_Wolf_JE1.png?4056b">
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Chestnut_Wolf_JE1.png/120px-Chestnut_Wolf_JE1.png?0a34d">
