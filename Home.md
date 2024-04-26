@@ -107,7 +107,7 @@ See [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Spotted_Wolf_JE1.png/120px-Spotted_Wolf_JE1.png?5e85b">
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Striped_Wolf_JE1.png/120px-Striped_Wolf_JE1.png?33c07">
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Woods_Wolf_JE1.png/120px-Woods_Wolf_JE1.png?5fee0">
-<i>pending MC 1.20.5</i></td></tr>
+<i>pending MC 1.20.5/1.20.6</i></td></tr>
 </table>
 
 **`YOU MUST ENABLE THE MOB-TYPES YOU WISH TO MANAGE. No mob-types are enabled by default.`​**
