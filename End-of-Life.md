@@ -20,5 +20,5 @@ Support:
 
 Support for future Minecraft versions:
 
-- SlimeDog/AggressiveAnimals may (or may not) require updates to work on future Minecraft versions
-- Anyone may fork AggressiveAnimals to support future Minecraft versions, or for any other purpose permitted under the GPL3 license
+- SlimeDog/MobColors may (or may not) require updates to work on future Minecraft versions
+- Anyone may fork MobColors to support future Minecraft versions, or for any other purpose permitted under the GPL3 license
