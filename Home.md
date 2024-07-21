@@ -1,5 +1,7 @@
 ![MobColors ▪ Manage mob colors and variants](https://user-images.githubusercontent.com/17748923/129453274-c7136967-992d-4f64-ab89-3a9df01e74ab.png)
 
+🛑 [End Of Life for SlimeDog/MobColors](https://github.com/SlimeDog/MobColors/wiki/End-of-Life)
+
 ### Version Support
 
 See [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support)
@@ -107,7 +109,7 @@ See [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Spotted_Wolf_JE1.png/120px-Spotted_Wolf_JE1.png?5e85b">
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Striped_Wolf_JE1.png/120px-Striped_Wolf_JE1.png?33c07">
 <img height="37" width="40" src="https://minecraft.wiki/images/thumb/Woods_Wolf_JE1.png/120px-Woods_Wolf_JE1.png?5fee0">
-<i>pending MC 1.20.5/1.20.6</i></td></tr>
+</td></tr>
 </table>
 
 **`YOU MUST ENABLE THE MOB-TYPES YOU WISH TO MANAGE. No mob-types are enabled by default.`​**
