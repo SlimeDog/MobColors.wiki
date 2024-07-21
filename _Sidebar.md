@@ -1,3 +1,4 @@
+🛑 [End of Life](https://github.com/SlimeDog/MobColors/wiki/End-of-Life)<br>
 ▪ [Overview](https://github.com/SlimeDog/MobColors/wiki/)<br>
 ▪ [Version Support](https://github.com/SlimeDog/MobColors/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/MobColors/wiki/How-It-Works)<br>
