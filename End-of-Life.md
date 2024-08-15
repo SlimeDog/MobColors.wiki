@@ -16,7 +16,7 @@ Completed tasks:
 Support:
 
 - Developer support is not available following end-of-life
-- Community support may be available on the [SpigotMC discussion thread](https://www.spigotmc.org/threads/393754/unread)
+- Community support may be available on the [SpigotMC discussion thread](https://www.spigotmc.org/threads/529252/unread)
 
 Support for future Minecraft versions:
 
